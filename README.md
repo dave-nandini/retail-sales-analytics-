@@ -15,3 +15,30 @@ How to Run and Explore the Project
 1. Open the Notebook: Click the "Open in Colab" badge at the top of the notebook file inside this repository to launch the code directly in your browser.
 2. Load the Data: The notebook is configured to pull the retail sales dataset directly from GitHub, so you can execute the cells without uploading files manually.
 3. Run All Cells: Go to Runtime ➡️ Run all to generate the interactive visualizations and dashboard metrics.
+
+
+## 📸 Dashboard Preview
+
+### Page 1: Sales & Profit Overview
+![Sales Dashboard](images/Retail sales_analytics_dashboard-1.png)
+
+![Sales Dashboard](images/Retail sales_analytics_dashboard-2.png)
+
+![Sales Dashboard](images/Retail sales_analytics_dashboard-3.png)
+
+![Sales Dashboard](images/Retail sales_analytics_dashboard-4.png)
+
+![Sales Dashboard](images/Retail sales_analytics_dashboard-5.png)
+
+### Page 2: Customer & Regional Analysis
+![Customer Dashboard](images/Product_and_customer_analysis_1.png)
+
+![Customer Dashboard](images/Product_and_customer_analysis_2.png)
+
+![Customer Dashboard](images/Product_and_customer_analysis_3.png)
+
+![Customer Dashboard](images/Product_and_customer_analysis_4.png)
+
+![Customer Dashboard](images/Product_and_customer_analysis_5.png)
+
+![Customer Dashboard](images/Product_and_customer_analysis_6.png)
