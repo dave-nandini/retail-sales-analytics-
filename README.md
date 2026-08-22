@@ -20,15 +20,15 @@ How to Run and Explore the Project
 ## 📸 Dashboard Preview
 
 ### Page 1: Sales & Profit Overview
-![Sales Dashboard](images/Retail sales_analytics_dashboard-1.png)
+![Sales Dashboard](images/Retail_sales_analytics_dashboard-1.png)
 
-![Sales Dashboard](images/Retail sales_analytics_dashboard-2.png)
+![Sales Dashboard](images/Retail_sales_analytics_dashboard-2.png)
 
-![Sales Dashboard](images/Retail sales_analytics_dashboard-3.png)
+![Sales Dashboard](images/Retail_sales_analytics_dashboard-3.png)
 
-![Sales Dashboard](images/Retail sales_analytics_dashboard-4.png)
+![Sales Dashboard](images/Retail_sales_analytics_dashboard-4.png)
 
-![Sales Dashboard](images/Retail sales_analytics_dashboard-5.png)
+![Sales Dashboard](images/Retail_sales_analytics_dashboard-5.png)
 
 ### Page 2: Customer & Regional Analysis
 ![Customer Dashboard](images/Product_and_customer_analysis_1.png)
