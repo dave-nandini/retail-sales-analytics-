@@ -16,6 +16,15 @@ How to Run and Explore the Project
 2. Load the Data: The notebook is configured to pull the retail sales dataset directly from GitHub, so you can execute the cells without uploading files manually.
 3. Run All Cells: Go to Runtime ➡️ Run all to generate the interactive visualizations and dashboard metrics.
 
+# Retail Sales Analysis Dashboard 📊
+
+An interactive Power BI dashboard designed to analyze retail sales, profitability, regional performance, and customer segments to drive data-backed business decisions.
+
+## 🛠️ Tools & Technologies Used
+* **Power BI Desktop:** For data modeling, DAX calculations, and visualization.
+* **Power Query:** For data cleaning, transformation, and ETL processes.
+* **DAX Formulas:** Developed custom measures for Average Order Value (AOV), Profit Margins, and Year-over-Year (YoY) growth.
+
 
 ## 📸 Dashboard Preview
 
