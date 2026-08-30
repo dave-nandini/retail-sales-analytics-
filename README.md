@@ -16,6 +16,29 @@ How to Run and Explore the Project
 2. Load the Data: The notebook is configured to pull the retail sales dataset directly from GitHub, so you can execute the cells without uploading files manually.
 3. Run All Cells: Go to Runtime ➡️ Run all to generate the interactive visualizations and dashboard metrics.
 
+## 🗄️ PostgreSQL & SQL Analysis
+
+PostgreSQL was used for database storage and SQL-based analysis.
+
+### Database Work
+- Created PostgreSQL database
+- Created and populated retail sales table
+- Performed data validation
+- Handled date and numeric fields
+
+### Basic SQL Analysis
+- Total Sales
+- Total Profit
+- Total Orders
+- Total Customers
+- Total Quantity
+- Sales by Category
+- Profit by Category
+- Sales by Region
+
+### SQL Files
+
+
 # Retail Sales Analysis Dashboard 📊
 
 An interactive Power BI dashboard designed to analyze retail sales, profitability, regional performance, and customer segments to drive data-backed business decisions.
