@@ -37,8 +37,8 @@ PostgreSQL was used for database storage and SQL-based analysis.
 - Sales by Region
 
 ### SQL Files
-- [Database Setup](sql/database_setup.sql)
-- [Basic SQL Analysis](sql/basic_analysis.sql)
+- [Database Setup](database_setup.sql)
+- [Basic SQL Analysis](basic_analysis.sql)
 
 
 # Retail Sales Analysis Dashboard 📊
